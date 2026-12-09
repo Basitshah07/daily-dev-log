@@ -7,3 +7,4 @@ Each line below is added automatically by a GitHub Actions workflow
 ## Entries
 
 - **2026-12-08** - Setup day: the daily log automation starts today. Dev tip: Small commits every day beat one giant commit every month.
+- **2026-12-09** - Dev tip: Explain the bug out loud; the answer often appears mid-sentence.
