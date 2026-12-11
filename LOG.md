@@ -10,3 +10,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-09** - Dev tip: Explain the bug out loud; the answer often appears mid-sentence.
 - **2026-12-11** - Dev tip: Ship small, learn fast, improve daily.
 - **2026-12-11** - Today I learned: GitHub shades the contribution box by the number of contributions that day, so steady small commits beat one big push.
+- **2026-12-11** - Practice note: reviewed how FastAPI background tasks work and when a real queue becomes necessary.
