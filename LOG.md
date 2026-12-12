@@ -13,3 +13,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-11** - Practice note: reviewed how FastAPI background tasks work and when a real queue becomes necessary.
 - **2026-12-11** - Project note: VibeGuard frontend is live; backend hosting is the remaining piece for working login and scans.
 - **2026-12-11** - Dev tip: read the error message twice before touching the code; half the fix is usually inside it.
+- **2026-12-12** - Dev tip: Comments should say why, code should say what.
