@@ -15,3 +15,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-11** - Dev tip: read the error message twice before touching the code; half the fix is usually inside it.
 - **2026-12-12** - Dev tip: Comments should say why, code should say what.
 - **2026-12-13** - Dev tip: Back up before you experiment, not after you regret.
+- **2026-12-15** - Dev tip: Read the error message twice before searching for the answer.
