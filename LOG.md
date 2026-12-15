@@ -17,3 +17,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-13** - Dev tip: Back up before you experiment, not after you regret.
 - **2026-12-15** - Dev tip: Read the error message twice before searching for the answer.
 - **2026-12-15** - Today I learned: In Flutter, Provider's notifyListeners rebuilds only the widgets listening to that provider, so state updates stay targeted.
+- **2026-12-15** - Practice note: SQLite indexes speed up reads on filtered columns, but every extra index slows inserts a little.
