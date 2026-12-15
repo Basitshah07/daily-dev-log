@@ -19,3 +19,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-15** - Today I learned: In Flutter, Provider's notifyListeners rebuilds only the widgets listening to that provider, so state updates stay targeted.
 - **2026-12-15** - Practice note: SQLite indexes speed up reads on filtered columns, but every extra index slows inserts a little.
 - **2026-12-15** - Project note: SpendWise stores transactions offline in SQLite, so the dashboard works without any network connection.
+- **2026-12-15** - Dev tip: Name variables after what they hold, not how they are computed; future-you reads names first.
