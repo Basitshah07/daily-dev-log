@@ -2,7 +2,9 @@ name: Daily Dev Log
 
 on:
   schedule:
+    - cron: "17 1 * * *"
     - cron: "17 7 * * *"
+    - cron: "17 15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,32 +17,38 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Append today's entry and commit
+      - name: Top up today's entries to five commits
         run: |
           git config user.name "Basit Shah"
           git config user.email "baasitshah407@gmail.com"
-          TIPS=(
-            "Small commits every day beat one giant commit every month."
-            "Read the error message twice before searching for the answer."
-            "Name things by what they do, not by what they are."
-            "Write the test first when the bug is hard to see."
-            "Keep secrets in environment variables, never in code."
-            "A README is a gift to your future self."
-            "Refactor only when you have tests watching your back."
-            "Explain the bug out loud; the answer often appears mid-sentence."
-            "Automate anything you have done three times by hand."
-            "Ship small, learn fast, improve daily."
-            "Comments should say why, code should say what."
-            "Back up before you experiment, not after you regret."
+          NOTES=(
+            "Dev tip: Small commits every day beat one giant commit every month."
+            "Learned: Read the error message twice before searching for the answer."
+            "Practice: Name things by what they do, not by what they are."
+            "Dev tip: Write the test first when the bug is hard to see."
+            "Learned: Keep secrets in environment variables, never in code."
+            "Practice: A README is a gift to your future self."
+            "Dev tip: Refactor only when you have tests watching your back."
+            "Learned: Explain the bug out loud; the answer often appears mid-sentence."
+            "Practice: Automate anything you have done three times by hand."
+            "Dev tip: Ship small, learn fast, improve daily."
+            "Learned: Comments should say why, code should say what."
+            "Practice: Back up before you experiment, not after you regret."
+            "Dev tip: Make it work, make it right, make it fast - in that order."
+            "Learned: The best debugging tool is a clear head and a small test case."
+            "Practice: Review your own code like a stranger wrote it."
           )
-          DAY=$(date -u +%j)
-          IDX=$((10#$DAY % ${#TIPS[@]}))
           TODAY=$(date -u +%F)
-          if grep -q "$TODAY" LOG.md 2>/dev/null; then
-            echo "Entry for $TODAY already exists, nothing to do."
-            exit 0
-          fi
-          printf -- "- **%s** - Dev tip: %s\n" "$TODAY" "${TIPS[$IDX]}" >> LOG.md
-          git add LOG.md
-          git commit -m "Daily log - $TODAY"
+          touch LOG.md
+          COUNT=$(grep -c "$TODAY" LOG.md || true)
+          echo "Entries for $TODAY so far: $COUNT"
+          DAY=$(date -u +%j)
+          while [ "$COUNT" -lt 5 ]; do
+            IDX=$(( (10#$DAY + COUNT) % ${#NOTES[@]} ))
+            printf -- "- **%s** - %s\n" "$TODAY" "${NOTES[$IDX]}" >> LOG.md
+            git add LOG.md
+            git commit -m "Daily log - $TODAY ($((COUNT + 1))/5)"
+            COUNT=$((COUNT + 1))
+          done
           git push
+          echo "Done: $COUNT entries for $TODAY."
