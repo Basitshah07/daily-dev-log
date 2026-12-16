@@ -20,3 +20,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-15** - Practice note: SQLite indexes speed up reads on filtered columns, but every extra index slows inserts a little.
 - **2026-12-15** - Project note: SpendWise stores transactions offline in SQLite, so the dashboard works without any network connection.
 - **2026-12-15** - Dev tip: Name variables after what they hold, not how they are computed; future-you reads names first.
+- **2026-12-16** - Dev tip: Name things by what they do, not by what they are.
