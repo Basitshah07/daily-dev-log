@@ -23,3 +23,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-16** - Dev tip: Name things by what they do, not by what they are.
 - **2026-12-16** - Today I learned: A prefix-sum array turns repeated range-sum queries into O(1) lookups after one O(n) pass to build it.
 - **2026-12-16** - Practice note: Idempotent API requests can be safely retried, which matters when a network call times out but may have succeeded.
+- **2026-12-16** - Project note: In OS Lab, SSTF disk scheduling cuts seek time versus FCFS but can starve far-away requests.
