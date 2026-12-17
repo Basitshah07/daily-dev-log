@@ -25,3 +25,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-16** - Practice note: Idempotent API requests can be safely retried, which matters when a network call times out but may have succeeded.
 - **2026-12-16** - Project note: In OS Lab, SSTF disk scheduling cuts seek time versus FCFS but can starve far-away requests.
 - **2026-12-16** - Dev tip: Use git bisect to binary-search history for the commit that introduced a bug instead of guessing.
+- **2026-12-17** - Dev tip: Refactor only when you have tests watching your back.
