@@ -26,3 +26,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-16** - Project note: In OS Lab, SSTF disk scheduling cuts seek time versus FCFS but can starve far-away requests.
 - **2026-12-16** - Dev tip: Use git bisect to binary-search history for the commit that introduced a bug instead of guessing.
 - **2026-12-17** - Dev tip: Refactor only when you have tests watching your back.
+- **2026-12-17** - Learned: Explain the bug out loud; the answer often appears mid-sentence.
