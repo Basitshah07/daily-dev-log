@@ -34,3 +34,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-18** - Practice: Automate anything you have done three times by hand.
 - **2026-12-18** - Dev tip: Ship small, learn fast, improve daily.
 - **2026-12-18** - Learned: Comments should say why, code should say what.
+- **2026-12-18** - Practice: Back up before you experiment, not after you regret.
