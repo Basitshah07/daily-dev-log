@@ -43,3 +43,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-20** - Dev tip: Ship small, learn fast, improve daily.
 - **2026-12-20** - Learned: Comments should say why, code should say what.
 - **2026-12-20** - Practice: Back up before you experiment, not after you regret.
+- **2026-12-20** - Dev tip: Make it work, make it right, make it fast - in that order.
