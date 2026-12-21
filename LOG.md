@@ -46,3 +46,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-20** - Dev tip: Make it work, make it right, make it fast - in that order.
 - **2026-12-20** - Learned: The best debugging tool is a clear head and a small test case.
 - **2026-12-21** - Dev tip: Check HTTP status codes first when an API call fails; 4xx is your request, 5xx is the server.
+- **2026-12-21** - Practice: Back up before you experiment, not after you regret.
