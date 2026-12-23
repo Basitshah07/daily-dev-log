@@ -58,3 +58,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-23** - Dev tip: Make it work, make it right, make it fast - in that order.
 - **2026-12-23** - Learned: The best debugging tool is a clear head and a small test case.
 - **2026-12-23** - Practice: Review your own code like a stranger wrote it.
+- **2026-12-23** - Dev tip: Small commits every day beat one giant commit every month.
