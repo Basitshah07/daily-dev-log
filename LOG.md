@@ -67,3 +67,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-24** - Practice: Name things by what they do, not by what they are.
 - **2026-12-25** - Practice: Review your own code like a stranger wrote it.
 - **2026-12-25** - Dev tip: Small commits every day beat one giant commit every month.
+- **2026-12-25** - Learned: Read the error message twice before searching for the answer.
