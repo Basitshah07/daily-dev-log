@@ -83,3 +83,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-28** - Practice: Name things by what they do, not by what they are.
 - **2026-12-28** - Dev tip: Write the test first when the bug is hard to see.
 - **2026-12-28** - Learned: Keep secrets in environment variables, never in code.
+- **2026-12-28** - Practice: A README is a gift to your future self.
