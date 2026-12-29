@@ -86,3 +86,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-28** - Practice: A README is a gift to your future self.
 - **2026-12-28** - Dev tip: Refactor only when you have tests watching your back.
 - **2026-12-29** - Dev tip: Write the test first when the bug is hard to see.
+- **2026-12-29** - Learned: Keep secrets in environment variables, never in code.
