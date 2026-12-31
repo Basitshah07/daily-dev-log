@@ -99,3 +99,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-31** - Dev tip: Refactor only when you have tests watching your back.
 - **2026-12-31** - Learned: Explain the bug out loud; the answer often appears mid-sentence.
 - **2026-12-31** - Practice: Automate anything you have done three times by hand.
+- **2026-12-31** - Dev tip: Ship small, learn fast, improve daily.
