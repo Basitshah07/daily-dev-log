@@ -102,3 +102,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2026-12-31** - Dev tip: Ship small, learn fast, improve daily.
 - **2027-01-01** - Learned: Read the error message twice before searching for the answer.
 - **2027-01-01** - Practice: Name things by what they do, not by what they are.
+- **2027-01-01** - Dev tip: Write the test first when the bug is hard to see.
