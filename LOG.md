@@ -109,3 +109,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2027-01-02** - Today I learned: PostgreSQL partial indexes only index rows matching a WHERE clause, keeping hot-path lookups lean.
 - **2027-01-02** - Practice note: In JavaScript, optional chaining returns undefined instead of throwing when a nested property is missing.
 - **2027-01-02** - Project note: For RAASTA segment matching, checking seat availability per segment avoids blocking seats that free up mid-route.
+- **2027-01-02** - Dev tip: Hash passwords with a slow algorithm like bcrypt or argon2, never with a fast hash like SHA-256.
