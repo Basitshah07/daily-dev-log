@@ -106,3 +106,4 @@ Each line below is added automatically by a GitHub Actions workflow
 - **2027-01-01** - Learned: Keep secrets in environment variables, never in code.
 - **2027-01-01** - Practice: A README is a gift to your future self.
 - **2027-01-02** - Dev tip: In Python, a list comprehension that needs a comment is usually clearer as a plain loop.
+- **2027-01-02** - Today I learned: PostgreSQL partial indexes only index rows matching a WHERE clause, keeping hot-path lookups lean.
